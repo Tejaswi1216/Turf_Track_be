@@ -3,15 +3,10 @@
 A production-style backend for a turf booking platform, built with **Express**, **Supabase**, and **Razorpay**.  
 This service handles authentication, turf management, booking workflows, online payments, and superadmin reporting/settlement APIs.
 
-## Why this project is recruiter-friendly
+## Frontend Repo
 
-This repository demonstrates:
-- Real-world backend architecture with modular routes/services/middleware
-- Role-based access control (`user`, `admin`, `superadmin`)
-- OTP-based onboarding and password recovery
-- Online payment integration (Razorpay) with signature verification
-- Booking conflict checks, status transitions, and cancellation/refund flows
-- Admin and superadmin reporting/export endpoints
+[TurfTrack Frontend](https://github.com/Tejaswi1216/Turf-Track_fe)
+
 
 ## Tech Stack
 
